@@ -1,0 +1,58 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/MODELSIM
+vDEMO1_XOR
+Z0 !s110 1776105461
+!i10b 1
+!s100 ]Xzj6jYg[>;I_Yc5cVYh32
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IbPNP>[eT^A6Ocafz1E0<00
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR
+w1776104234
+8C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/DEMO1_XOR.v
+FC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/DEMO1_XOR.v
+!i122 2
+L0 15 17
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776105461.000000
+!s107 C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/DEMO1_XOR.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/DEMO1_XOR.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@d@e@m@o1_@x@o@r
+vtestbench
+R0
+!i10b 1
+!s100 0k7e<@9_I=3zVCNU5OWQ>0
+R1
+I68HgPfS3j^[A>?2fJM;P]2
+R2
+R3
+w1776105424
+8C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/TESTBENCH.v
+FC:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/TESTBENCH.v
+!i122 3
+L0 3 24
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/TESTBENCH.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/camor/Documents/FPGA_DEMO/T09/DEMO1_XOR/TESTBENCH.v|
+!i113 1
+R6
+R7
